@@ -1,1 +1,1 @@
-[Документация](xml-ui-layouts.md)
+[Документация](main-page.md)
